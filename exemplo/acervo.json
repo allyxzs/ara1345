@@ -1,0 +1,41 @@
+{
+  "slots": 3,
+  "items": [
+    {
+      "id": "P1",
+      "title": "Hand-painted poster, 1962 revival",
+      "year": 1962,
+      "genre": "poster",
+      "rarity": 88,
+      "relevance": 92,
+      "condition": 64
+    },
+    {
+      "id": "C1",
+      "title": "Velvet cape, touring company",
+      "year": 1948,
+      "genre": "costume",
+      "rarity": 95,
+      "relevance": 85,
+      "condition": 52
+    },
+    {
+      "id": "S1",
+      "title": "Annotated prompt book",
+      "year": 1975,
+      "genre": "script",
+      "rarity": 70,
+      "relevance": 96,
+      "condition": 78
+    },
+    {
+      "id": "P2",
+      "title": "Silkscreen poster, street theatre",
+      "year": 1983,
+      "genre": "poster",
+      "rarity": 60,
+      "relevance": 74,
+      "condition": 90
+    }
+  ]
+}

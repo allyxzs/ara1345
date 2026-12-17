@@ -1,0 +1,6 @@
+#!/bin/sh
+# ARA 1345 Theatre Curator — launcher. TypeScript with erasable types on
+# Node 22+ (native type stripping), zero dependencies.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec node "$DIR/src/main.ts" "$@"
